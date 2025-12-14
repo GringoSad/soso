@@ -1,0 +1,179 @@
+/* DiscordProfile.css */
+.discord-profile {
+    position: relative;
+    width: 300px;
+    background: var(--pk-glass);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    /* Safari support */
+    border: 2px solid var(--pk-glass-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(255, 183, 197, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 10;
+}
+
+.discord-profile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(255, 183, 197, 0.5);
+}
+
+.profile-banner {
+    height: 120px;
+    background-color: var(--pk-secondary);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.profile-avatar-wrapper {
+    position: absolute;
+    top: 76px;
+    /* Banner (120) - Half Avatar (88/2 = 44) = 76px top to center align */
+    left: 20px;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: var(--pk-bg);
+    padding: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profile-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: var(--pk-white);
+    border: 2px solid var(--pk-white);
+}
+
+/* Status indicator dot */
+.profile-status {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    width: 22px;
+    height: 22px;
+    background-color: #43b581;
+    /* Discord Online Green */
+    border: 4px solid var(--pk-bg);
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.profile-body {
+    padding: 60px 20px 20px;
+    /* Top padding to clear avatar */
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.3));
+}
+
+.profile-username {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--pk-text);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    line-height: 1.2;
+}
+
+.profile-tag {
+    color: #888;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.profile-badges {
+    margin-top: 8px;
+    display: flex;
+    gap: 8px;
+}
+
+.badge {
+    font-size: 0.8rem;
+    background: var(--pk-primary);
+    color: white;
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+}
+/* Avatar Decoration */
+.avatar-decoration {
+  position: absolute;
+  top: -15px;
+  right: -10px;
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+  animation: wiggle 3s infinite ease-in-out;
+  z-index: 3;
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+/* Bio */
+.profile-bio {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  color: var(--pk-text);
+  line-height: 1.4;
+  border-left: 3px solid var(--pk-secondary);
+  padding-left: 8px;
+  /* Limit lines */
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Badges Container */
+.profile-badges-container {
+  margin-top: 16px;
+  background: rgba(255, 255, 255, 0.4);
+  padding: 8px;
+  border-radius: var(--radius-sm);
+}
+
+.badges-title {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #666;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.profile-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.badge-icon {
+  font-size: 1.2rem;
+  cursor: help;
+  transition: transform 0.2s;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 4px;
+  padding: 2px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge-icon:hover {
+  transform: scale(1.2);
+  background: white;
+}
+
+.no-badges {
+  font-size: 0.8rem;
+  color: #999;
+  font-style: italic;
+}

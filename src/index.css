@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Hello Kitty Palette */
+  --hk-pink-light: #ffe6ee;
+  --hk-pink: #ffc2d4;
+  --hk-pink-dark: #ff8fab;
+  --hk-red: #ff0000;
+  --hk-white: #ffffff;
+  --hk-text: #4a4a4a;
+  --hk-accent: #fb6f92;
+
+  /* UI Variables */
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.8);
+  --glass-shadow: 0 8px 32px 0 rgba(255, 194, 212, 0.37);
+
+  font-family: 'Quicksand', system-ui, sans-serif;
+  line-height: 1.6;
+  font-weight: 500;
+
+  color-scheme: light;
+  color: var(--hk-text);
+  background-color: var(--hk-pink-light);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 50%, var(--hk-white), var(--hk-pink-light));
+}
+
+#root {
+  width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--hk-accent);
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+
+h1 {
+  font-size: 3.5rem;
+  letter-spacing: -1px;
+  text-shadow: 2px 2px 0px white;
+}
+
+h2 {
+  font-size: 2.2rem;
+}
+
+button {
+  border-radius: 50px;
+  border: 2px solid var(--hk-white);
+  padding: 0.8em 1.6em;
+  font-size: 1.1em;
+  font-weight: 700;
+  font-family: inherit;
+  background-color: var(--hk-pink);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(255, 143, 171, 0.4);
+}
+
+button:hover {
+  background-color: var(--hk-pink-dark);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 143, 171, 0.6);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* Scrollbar beautification */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--hk-pink-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--hk-pink-dark);
+  border-radius: 10px;
+  border: 3px solid var(--hk-pink-light);
+}

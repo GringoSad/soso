@@ -1,0 +1,107 @@
+.app-container {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    /* For floating elements to not cause scroll */
+}
+
+.main-content {
+    position: relative;
+    z-index: 10;
+    /* Above floating elements */
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.title {
+    font-family: var(--font-main);
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--pk-secondary);
+    text-shadow: 3px 3px 0px white, 5px 5px 0px rgba(255, 183, 197, 0.5);
+    margin-bottom: var(--spacing-sm);
+    animation: titleBounce 2s infinite ease-in-out;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: var(--pk-text);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(4px);
+    padding: 8px 24px;
+    border-radius: var(--radius-full);
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.15);
+    margin-bottom: var(--spacing-xl);
+    border: 1px solid white;
+}
+
+@keyframes titleBounce {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(2deg);
+    }
+}
+
+/* Responseiveness */
+@media (max-width: 600px) {
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .subtitle {
+        font-size: 1.2rem;
+    }
+}
+/* Login Button & States */
+.login-prompt p {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  color: var(--pk-text);
+}
+
+.login-btn {
+  background-color: #5865F2;
+  color: white;
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  font-size: 1rem;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(88, 101, 242, 0.4);
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(88, 101, 242, 0.6);
+  background-color: #4752C4;
+}
+
+.loading-state {
+  font-family: var(--font-main);
+  font-size: 1.5rem;
+  color: var(--pk-secondary);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}

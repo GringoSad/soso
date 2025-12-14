@@ -1,0 +1,25 @@
+:root {
+  /* Color Palette - Hello Kitty Theme */
+  --pk-primary: #FFB7C5;    /* Sakura Pink */
+  --pk-secondary: #FF69B4;  /* Hot Pink */
+  --pk-accent: #FF0000;     /* Bow Red */
+  --pk-white: #FFFFFF;      /* Pure White */
+  --pk-bg: #FFF0F5;         /* Lavender Blush (Very light pink bg) */
+  --pk-text: #4A4A4A;       /* Dark Grey Text */
+  --pk-glass: rgba(255, 255, 255, 0.6);
+  --pk-glass-border: rgba(255, 255, 255, 0.8);
+  
+  /* Typography */
+  --font-main: 'Start', 'Quicksand', sans-serif; /* 'Start' is often used for retro/gamey vibes, fallback to Quicksand */
+  
+  /* Spacing */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  /* Borders */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-full: 9999px;
+}
